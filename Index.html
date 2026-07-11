@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miloop.id - Toko Rajutan Aesthetic</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=DUMMY-GA-12345"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'DUMMY-GA-12345');
+    </script>
+</head>
+<body>
+    
+    <div id="login-screen" class="login-overlay">
+        <div class="login-box">
+            <img src="images/logo.jpeg" alt="Logo Miloop" style="width: 100px; border-radius: 50%; margin-bottom: 15px;">
+            <h2>Selamat Datang di Miloop.id</h2>
+            <p>Silakan masuk untuk melihat koleksi rajutan kami.</p>
+            <form id="login-form">
+                <input type="text" id="login-nama" placeholder="Nama Kamu" required>
+                <input type="password" id="login-sandi" placeholder="Kata Sandi (bebas)" required>
+                <button type="submit" class="btn-masuk">Masuk ke Toko</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="main-store" style="display: none;">
+
+        <header>
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="images/logo.jpeg" alt="Logo Miloop" style="height: 40px; border-radius: 50%;">
+                    <span>Miloop.id</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#katalog">Katalog</a></li>
+                    <li><a href="#tentang">Tentang Kami</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="profile-icon" id="profile-btn">👤 Profil Saya</div>
+                    <div class="cart-icon" id="cart-btn">🛒 Keranjang (<span id="cart-count">0</span>)</div>
+                </div>
+            </nav>
+        </header>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Rajutan Penuh Cinta dari Miloop.id</h1>
+                <p>Temukan koleksi handmade amigurumi, tas, dan topi rajut eksklusif yang bikin gayamu makin aesthetic.</p>
+                <a href="#katalog" class="btn-belanja">Belanja Sekarang</a>
+            </div>
+        </section>
+
+        <section id="katalog" class="katalog-section">
+            <h2>Katalog Produk</h2>
+            <div class="filter-container">
+                <input type="text" id="search-input" placeholder="Cari nama produk...">
+                <select id="kategori-filter">
+                    <option value="semua">Semua Kategori</option>
+                    <option value="amigurumi">Amigurumi (Boneka)</option>
+                    <option value="topi">Bucket Hat</option>
+                    <option value="tas">Tas Rajut</option>
+                    <option value="aksesoris">Gantungan Kunci</option>
+                </select>
+            </div>
+
+            <div class="produk-grid" id="produk-list">
+                <div class="produk-card" data-kategori="amigurumi" data-harga="120000" data-nama="Amigurumi Luffy">
+                    <img src="images/amigurumi-luffy.jpeg" alt="Amigurumi Luffy">
+                    <h3>Amigurumi Luffy</h3>
+                    <p class="harga">Rp 120.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="amigurumi" data-harga="110000" data-nama="Amigurumi Pochacco">
+                    <img src="images/amigurumi-pochacco.jpeg" alt="Amigurumi Pochacco">
+                    <h3>Amigurumi Pochacco</h3>
+                    <p class="harga">Rp 110.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="topi" data-harga="85000" data-nama="Bucket Hat Frog">
+                    <img src="images/bucket-hat-frog.jpeg" alt="Bucket Hat Frog">
+                    <h3>Bucket Hat Frog</h3>
+                    <p class="harga">Rp 85.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="topi" data-harga="95000" data-nama="Bucket Hat Strawberry">
+                    <img src="images/bucket-hat-strawberry.jpeg" alt="Bucket Hat Strawberry">
+                    <h3>Bucket Hat Strawberry</h3>
+                    <p class="harga">Rp 95.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="tas" data-harga="150000" data-nama="Totebag Blue Flower">
+                    <img src="images/totebag-blue-flower.jpeg" alt="Totebag Blue Flower">
+                    <h3>Totebag Blue Flower</h3>
+                    <p class="harga">Rp 150.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="aksesoris" data-harga="35000" data-nama="Keychain Frog">
+                    <img src="images/keychain-frog.jpeg" alt="Keychain Frog">
+                    <h3>Keychain Frog</h3>
+                    <p class="harga">Rp 35.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="amigurumi" data-harga="135000" data-nama="Amigurumi Nezuko">
+                    <img src="images/amigurumi-nezuko.jpeg" alt="Amigurumi Nezuko">
+                    <h3>Amigurumi Nezuko</h3>
+                    <p class="harga">Rp 135.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+                <div class="produk-card" data-kategori="topi" data-harga="90000" data-nama="Bucket Hat Monster Inc">
+                    <img src="images/bucket-hat-monster-inc.jpeg" alt="Bucket Hat Monster Inc">
+                    <h3>Bucket Hat Monster Inc</h3>
+                    <p class="harga">Rp 90.000</p>
+                    <button class="btn-tambah">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="about-section" style="padding: 50px 5%; background-color: #FFF; text-align: center;">
+            <h2 style="color: #B98B73; margin-bottom: 20px;">Tentang Miloop.id</h2>
+            <img src="images/logo.jpeg" alt="Miloop Logo Besar" style="width: 150px; border-radius: 50%; margin-bottom: 20px;">
+            <p style="max-width: 600px; margin: 0 auto; line-height: 1.6;">
+                Miloop.id berawal dari kecintaan terhadap seni merajut. Kami menghadirkan produk <i>handmade</i> berkualitas mulai dari amigurumi yang menggemaskan, hingga tas dan topi yang <i>aesthetic</i>. Setiap jahitan dibuat dengan teliti untuk memberikan kehangatan dan gaya unik bagi penggunanya.
+            </p>
+        </section>
+
+        <div id="modal-cart" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-cart">&times;</span>
+                
+                <div id="cart-view">
+                    <h2>Keranjang Belanja</h2>
+                    <div id="cart-items-container">
+                        <p>Keranjangmu masih kosong.</p>
+                    </div>
+                    <div class="cart-summary">
+                        <h3>Total: <span id="cart-total">Rp 0</span></h3>
+                    </div>
+                    <div class="checkout-section">
+                        <h3>Informasi Pengiriman</h3>
+                        <form id="checkout-form">
+                            <input type="text" id="nama-pembeli" placeholder="Nama Lengkap" required>
+                            <textarea id="alamat-pembeli" placeholder="Alamat Pengiriman..." required></textarea>
+                            <select id="payment-method" required>
+                                <option value="">-- Pilih Metode --</option>
+                                <option value="midtrans">QRIS / Virtual Account</option>
+                                <option value="xendit">Gopay / ShopeePay</option>
+                            </select>
+                            <button type="submit" class="btn-checkout">Proses Checkout</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="payment-view" style="display: none; text-align: center;">
+                    <h2 style="color: green;">Checkout Berhasil!</h2>
+                    <p>Silakan lakukan pembayaran untuk menyelesaikan pesanan.</p>
+                    <div style="margin: 20px 0; padding: 20px; border: 2px dashed #B98B73; border-radius: 10px;">
+                        <h3 id="display-payment-method">Metode Pembayaran</h3>
+                        <img src="images/qr-dummy.jpeg" alt="QRIS" style="width: 200px; margin: 15px 0;">
+                        <p style="font-size: 20px; font-weight: bold; letter-spacing: 2px;">VA: 8809 1234 5678</p>
+                    </div>
+                    <button id="btn-selesai-bayar" class="btn-masuk" style="width: 100%;">Saya Sudah Bayar</button>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="modal-profil" class="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="close-profil">&times;</span>
+                <h2 style="color: #B98B73; text-align: center; margin-bottom: 20px;">Profil Saya</h2>
+                
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <div style="font-size: 50px;">👤</div>
+                    <h3 id="nama-user-profil">Nama User</h3>
+                    <p>Member Miloop.id</p>
+                </div>
+
+                <hr style="border: 1px solid #eee; margin-bottom: 20px;">
+
+                <h3>Riwayat Pembelian</h3>
+                <div id="riwayat-container" style="margin-top: 15px; max-height: 200px; overflow-y: auto;">
+                    <p style="color: gray;">Belum ada riwayat pembelian.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 Miloop.id. All rights reserved.</p>
+                <p>Proyek UAS KAIT II - Administrasi Bisnis</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
